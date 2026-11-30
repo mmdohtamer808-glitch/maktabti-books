@@ -1,7 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.5",
+  "versionCode": 12,
+  "versionName": "2.6",
   "apkUrl": "https://raw.githubusercontent.com/mmdohtamer808-glitch/maktabti-books/main/maktabti-update.apk",
-  "changelog": "تحديث دوحا التوب واحد بس",
+  "sha256": "180fb58a7db7999aef8c6e746212bc5c63e3787dbc2855ad89e5d7b3dc552561",
+  "changelog": "تم اصدار نسخة جديدة خالية من المشاكل بمميزات جديدة",
   "forceUpdate": false
 }
