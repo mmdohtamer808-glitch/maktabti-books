@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "3.0",
+  "versionCode": 17,
+  "versionName": "3.1",
   "apkUrl": "https://raw.githubusercontent.com/mmdohtamer808-glitch/maktabti-books/main/maktabti-update.apk",
-  "sha256": "b7430def74bc92040cc91e380ffcd0b4c052353a7c0b828efdb0b7496f99198e",
-  "changelog": "تحديث جديد",
+  "sha256": "752e5a435b4c1a394dad48952e80a1e3bab5934a634455e59a391adf47944141",
+  "changelog": "Update build.gradle",
   "forceUpdate": false
 }
